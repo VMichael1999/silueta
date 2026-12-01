@@ -1,6 +1,37 @@
-# Silueta — Tienda de ropa con probador virtual
+<div align="center">
+
+# Silueta
+
+**Tienda de ropa con probador virtual** — toda la tienda se prueba sobre tu propio modelo.
+
+![Flutter](https://img.shields.io/badge/Flutter-3.29-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-%5E3.7-0175C2?logo=dart&logoColor=white)
+![State](https://img.shields.io/badge/state-BLoC-1F9E8B)
+![Architecture](https://img.shields.io/badge/arquitectura-limpia-6C63FF)
+![Routing](https://img.shields.io/badge/routing-go__router-F4735E)
+![DB](https://img.shields.io/badge/db-Drift-4B8BBE)
+![Theme](https://img.shields.io/badge/tema-oscuro-0B0B0C)
+![Platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-lightgrey?logo=apple&logoColor=white)
+![Locale](https://img.shields.io/badge/idioma-es__PE-yellow)
+![Tests](https://img.shields.io/badge/tests-bloc__test%20%2B%20mocktail-success)
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+
+</div>
+
+---
 
 Aplicación móvil en **Flutter** (Android e iOS) construida a partir del prototipo `silueta-prototipo.html` con **Arquitectura Limpia**, **BLoC**, **23 pantallas en español (`es_PE`)**, **moneda en dólares (`USD`, `$240.00`)**, **tema oscuro exclusivo (`#0B0B0C`)**, **tipografía única `Archivo`** y **motor determinista de figura de ocho cabezas + pipeline de assets de estudio**.
+
+## Capturas
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/01-onboarding.png" width="200" /><br/><sub>Onboarding</sub></td>
+    <td align="center"><img src="docs/screenshots/02-login.png" width="200" /><br/><sub>Inicio de sesión</sub></td>
+    <td align="center"><img src="docs/screenshots/03-probador.png" width="200" /><br/><sub>Probador</sub></td>
+    <td align="center"><img src="docs/screenshots/04-tienda.png" width="200" /><br/><sub>Tienda</sub></td>
+  </tr>
+</table>
 
 ## Usuario de demostración
 - **Nombre:** `Michael Dev` (`MD`)
@@ -69,7 +100,7 @@ silueta/
 ## Cómo correr el proyecto, los generadores y las pruebas
 
 ```bash
-cd /Users/entelgy/Documents/silueta
+cd silueta
 
 # 1. Instalar dependencias y generar localizaciones (es_PE)
 flutter pub get
