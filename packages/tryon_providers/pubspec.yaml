@@ -1,0 +1,16 @@
+name: tryon_providers
+description: Capa unificada para generar y editar imágenes con OpenAI, Gemini, Seedream, xAI o un relay compatible. Un solo contrato, el manejo de errores y de bloqueos de moderación ya resuelto.
+version: 0.1.0
+repository: https://github.com/VMichael1999/tryon_providers
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  dio: ^5.7.0
+  dartz: ^0.10.1
+  equatable: ^2.0.5
+
+dev_dependencies:
+  lints: ^4.0.0
+  test: ^1.25.0

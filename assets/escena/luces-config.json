@@ -1,0 +1,36 @@
+{
+  "studio": "Silueta 3-Point Cobalt Set",
+  "background": "#0B0B0C",
+  "lights": [
+    {
+      "name": "key_left",
+      "color": "#EDE7DF",
+      "intensity": 1.15,
+      "position": [
+        -1.2,
+        1.9,
+        1.6
+      ]
+    },
+    {
+      "name": "fill_right",
+      "color": "#9A958E",
+      "intensity": 0.65,
+      "position": [
+        1.4,
+        1.4,
+        1.5
+      ]
+    },
+    {
+      "name": "zenith_cobalt_bounce",
+      "color": "#4B5BFF",
+      "intensity": 0.48,
+      "position": [
+        0.0,
+        2.6,
+        -0.4
+      ]
+    }
+  ]
+}
