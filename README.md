@@ -41,12 +41,28 @@ Aplicación móvil en **Flutter** (Android e iOS) construida a partir del protot
 
 ---
 
+## De dónde sale esto
+
+El diseño y la interacción están definidos en un prototipo HTML de un solo archivo, y la app
+se construyó a partir de él y de tres prompts. Todo eso vive en [`docs/`](docs):
+
+- **[`docs/silueta-prototipo.html`](docs/silueta-prototipo.html)** — las 23 pantallas
+  navegables, sin dependencias. Es la fuente de verdad del diseño: ante cualquier duda sobre
+  un espaciado, un texto o el tiempo de una animación, manda el prototipo.
+- **[`docs/prompts/01-arquitectura-flutter.md`](docs/prompts/01-arquitectura-flutter.md)** — la arquitectura, las pantallas y los requisitos de privacidad.
+- **[`docs/prompts/02-assets-antigravity.md`](docs/prompts/02-assets-antigravity.md)** — el maniquí, las 36 piezas de ropa, los iconos y las animaciones.
+- **[`docs/prompts/03-tryon-providers.md`](docs/prompts/03-tryon-providers.md)** — cómo se engancha `packages/tryon_providers` y las reglas que no se negocian.
+
 ## Árbol de carpetas
 
 ```text
 silueta/
 ├── CONTACTO.md                   # Hoja de contacto de las 36 prendas sobre maniquí medio
 ├── MAPEO.md                      # Mapeo 1:1 de selectores/funciones del prototipo HTML a Flutter
+├── docs/
+│   ├── silueta-prototipo.html    # El prototipo: 23 pantallas, un solo archivo, fuente de verdad del diseño
+│   ├── prompts/                  # Los tres prompts: arquitectura, assets e integración de tryon_providers
+│   └── screenshots/              # Capturas de la app construida
 ├── pubspec-assets.yaml           # Bloque de assets y fuentes listo para pegar
 ├── pubspec.yaml
 ├── packages/
